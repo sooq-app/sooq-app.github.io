@@ -1,5 +1,5 @@
 /* سوق — بيشتغل من غير نت بعد أول فتح */
-var V = "sooq-v1";
+var V = "sooq-v2";
 var ASSETS = ["./", "index.html", "style.css", "app.js", "content.js", "manifest.webmanifest",
   "icons/icon.svg", "fonts/baloo-arabic-700.woff2", "fonts/cairo-arabic-400.woff2"];
 self.addEventListener("install", function (e) {
